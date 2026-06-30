@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>KSP Primadana - Target Unit</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body style="margin: 0; background-color: #f4f6f9; font-family: 'Poppins', sans-serif;">
+
+    <div class="app-container">
+        
+        <header style="display: flex; align-items: center; justify-content: center; gap: 15px; padding: 20px 10px; background: linear-gradient(135deg, #0A192F 0%, #112240 100%); color: white; border-bottom: 3px solid #D4AF37; box-shadow: 0 4px 12px rgba(0,0,0,0.15);">
+            
+            <img src="logo.png" alt="Logo KSP Primadana" style="width: 55px; height: 55px; object-fit: contain; border-radius: 12px; box-shadow: 0 4px 8px rgba(0,0,0,0.3); background-color: transparent;">
+            
+            <div style="text-align: left;">
+                <h1 style="margin: 0; font-size: 22px; font-weight: 700; letter-spacing: 0.5px; color: #ffffff; line-height: 1.2;">KSP PRIMADANA</h1>
+                <p style="margin: 2px 0 0 0; font-size: 11px; font-weight: 600; color: #D4AF37; letter-spacing: 1.5px; text-transform: uppercase;">OPERASIONAL UNIT</p>
+            </div>
+        </header>
+
+        <main id="app-content" style="padding: 15px; min-height: calc(100vh - 160px); box-sizing: border-box;">
+            </main>
+
+                <nav class="bottom-nav">
+            <button id="nav-mingguan" class="active" onclick="switchTab('mingguan')">
+                <span class="icon">📊</span><small>Mingguan</small>
+            </button>
+            <button id="nav-unit" onclick="switchTab('unit')">
+                <span class="icon">🎯</span><small>Target Unit</small>
+            </button>
+            <button id="nav-beban" onclick="switchTab('beban')">
+                <span class="icon">💼</span><small>Beban Unit</small>
+            </button>
+            <button id="nav-berhitung" onclick="switchTab('berhitung')">
+                <span class="icon">🧮</span><small>Berhitung</small>
+            </button>
+            <button id="nav-laporan" onclick="switchTab('laporan')">
+                <span class="icon">📝</span><small>Laporan</small>
+            </button>
+        </nav>
+
+
+    </div>
+
+    <script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,238 @@
+* {
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #e5e5e5;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.app-container {
+    width: 100%;
+    max-width: 480px;
+    height: 100vh;
+    background-color: #f8f9fa;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+    position: relative;
+    overflow: hidden;
+}
+
+header {
+    background: linear-gradient(135deg, #0A192F 0%, #112240 100%);
+    color: #D4AF37;
+    padding: 25px 20px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    z-index: 10;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+header p {
+    margin: 5px 0 0;
+    font-size: 14px;
+    color: #8892B0;
+    font-weight: 300;
+}
+
+main {
+    flex: 1;
+    padding: 20px;
+    overflow-y: auto;
+    background-color: #f8f9fa;
+}
+
+.card {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    border-top: 4px solid #D4AF37;
+    margin-bottom: 15px;
+}
+
+.card h2 {
+    margin-top: 0;
+    font-size: 18px;
+    color: #0A192F;
+}
+
+.bottom-nav {
+    display: flex;
+    background-color: #ffffff;
+    border-top: 1px solid #eaeaea;
+    box-shadow: 0 -4px 15px rgba(0,0,0,0.05);
+    z-index: 10;
+}
+
+.bottom-nav button {
+    flex: 1;
+    background: none;
+    border: none;
+    padding: 12px 5px;
+    font-size: 12px;
+    color: #8892B0;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: all 0.3s ease;
+}
+
+.bottom-nav button .icon {
+    font-size: 20px;
+    margin-bottom: 4px;
+    filter: grayscale(100%);
+    opacity: 0.6;
+    transition: all 0.3s ease;
+}
+
+.bottom-nav button.active {
+    color: #D4AF37;
+}
+
+.bottom-nav button.active .icon {
+    filter: grayscale(0%);
+    opacity: 1;
+    transform: translateY(-2px);
+}
+
+/* ================= TAMPILAN TABEL MEWAH ================= */
+.table-container {
+    overflow-x: auto;
+    margin-top: 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    background: #fff;
+    border: 1px solid #eaeaea;
+}
+
+.lux-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+    text-align: center;
+}
+
+.lux-table th, .lux-table td {
+    border: 1px solid #eaeaea;
+    padding: 10px 5px;
+}
+
+.lux-table thead th {
+    background-color: #0A192F;
+    color: #D4AF37;
+    font-weight: 600;
+    font-size: 12px;
+    vertical-align: middle;
+}
+
+.lux-table tbody td {
+    color: #333;
+    font-weight: 500;
+}
+
+.lux-table tbody td:first-child {
+    font-weight: 600;
+    color: #0A192F;
+    background-color: #f8f9fa;
+}
+
+.lux-table input {
+    width: 100%;
+    border: none;
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    color: #0A192F;
+    background: transparent;
+    outline: none;
+}
+
+.lux-table input:focus {
+    background: #eef2f7;
+    border-radius: 4px;
+}
+
+.lux-table tfoot th {
+    background-color: #f1f3f5;
+    color: #0A192F;
+    font-weight: 700;
+}
+
+.grand-total-box {
+    margin-top: 20px;
+    background: linear-gradient(135deg, #0A192F 0%, #112240 100%);
+    color: #D4AF37;
+    padding: 18px 15px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    border-bottom: 4px solid #D4AF37;
+}
+
+.grand-total-box span {
+    font-size: 12px;
+    color: #8892B0;
+    margin-bottom: 5px;
+    letter-spacing: 1px;
+}
+
+.grand-total-box strong {
+    font-size: 22px;
+    letter-spacing: 1px;
+}
+/* EFEK ANIMASI HALUS SAAT PINDAH MENU */
+#app-content {
+    animation: fadeIn 0.4s ease-out;
+}
+
+@keyframes fadeIn {
+    0% { opacity: 0; transform: translateY(15px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
+
+/* DESAIN NOTIFIKASI MELAYANG (TOAST) ALA M-BANKING */
+#toast-notif {
+    visibility: hidden;
+    min-width: 250px;
+    background: linear-gradient(135deg, #28a745 0%, #218838 100%);
+    color: #fff;
+    text-align: center;
+    border-radius: 30px;
+    padding: 15px 20px;
+    position: fixed;
+    z-index: 10000;
+    left: 50%;
+    bottom: 80px; /* Muncul di atas menu bawah */
+    transform: translateX(-50%);
+    font-size: 13px;
+    font-weight: bold;
+    box-shadow: 0px 8px 20px rgba(40, 167, 69, 0.4);
+    transition: visibility 0.5s, opacity 0.5s linear;
+    opacity: 0;
+}
+
+#toast-notif.show {
+    visibility: visible;
+    opacity: 1;
+}
